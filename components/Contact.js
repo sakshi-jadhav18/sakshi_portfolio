@@ -1,5 +1,6 @@
 import React from "react";
 import { FaPhone, FaMapMarkerAlt } from "react-icons/fa";
+import Image from 'next/image';
 
 const ContactPage = () => {
   // Scroll to top function
@@ -33,7 +34,7 @@ const ContactPage = () => {
               <label className="block mb-1 text-sm">Email</label>
               <div className="flex items-center border border-orange-400 rounded-lg bg-gray-700 overflow-hidden">
                 <div className="flex items-center justify-center px-3">
-                  <img
+                  <Image
                     src="/logo.png"
                     alt="Logo"
                     className="w-6 h-6 rounded-full object-cover"
@@ -75,7 +76,7 @@ const ContactPage = () => {
         {/* Profile Card */}
         <div className="flex-1 mt-10 md:mt-0 flex flex-col items-center text-center justify-center">
           <div className="w-40 h-40 rounded-full overflow-hidden border-4 border-orange-400 mb-4">
-            <img
+            <Image
               src="/1.jpg"
               alt="Sakshi Jadhav"
               className="w-full h-full object-cover"

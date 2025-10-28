@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import Image from 'next/image';
 
 const educationData = [
   {
@@ -70,7 +71,7 @@ function EducationCard({ edu }) {
 
       {/* Timeline Logo */}
       <div className="flex justify-center items-center w-14 h-14 rounded-full bg-gray-900 border-4 border-purple-500 absolute left-1/2 transform -translate-x-1/2 z-10">
-        <img
+        <Image
           src={edu.logo}
           alt={edu.college}
           className="w-10 h-10 rounded-full object-cover"

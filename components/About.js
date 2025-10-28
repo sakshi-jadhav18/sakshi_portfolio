@@ -2,6 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import Image from 'next/image';
+
 
 export default function Portfolio() {
   // Roles you want to rotate
@@ -94,7 +96,7 @@ export default function Portfolio() {
         {/* Right Image aligned with Frontend Developer */}
         <div className="flex justify-center mt-14 md:mt-16">
           <div className="w-48 h-48 rounded-full border-4 border-orange-400 overflow-hidden shadow-lg">
-            <img
+            <Image
               src="/1.jpg" // replace with your profile image
               alt="Profile"
               className="w-full h-full object-cover"
